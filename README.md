@@ -9,4 +9,4 @@ I'm looking for software and computer engineering internships.
 - **C++ calculator**
 
 ## Tools
-C++, SolidWorks
+C++, JavaScript (Fundementals)
